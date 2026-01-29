@@ -143,4 +143,4 @@ id, tittle, author, stock, cretedAt, updateAt
 
 History user yang meminjam
 id, userId, bookId, borrowDate, latitude, longtitude, createdAt, updateAt
-![Uploading image.png…]()
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/f4d7f220-fe7d-422e-b118-8ebe2a31634f" />
